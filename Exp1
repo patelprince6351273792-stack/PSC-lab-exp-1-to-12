@@ -15,3 +15,28 @@ int main()
       return 0;
 }
 
+//program 2
+//patel prince kumar rajeshbhai 
+//roll no.:115
+
+//WAP to display a "Hello World message"
+#include<stdio.h>
+int main()
+{
+      printf("Hello World");
+      return 0;
+}
+
+//program 3
+//patel prince kumar rajeshbhai 
+//roll no.:115
+
+//WAP which demonstrate the use of \n, \t escape sequences
+#include<stdio.h>
+int main()
+{
+      printf("Hello World \n \t Save Water");
+      return 0;
+}
+
+
