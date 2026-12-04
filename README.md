@@ -1,1 +1,0 @@
-# PSC-lab-exp-1-to-12
