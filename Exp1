@@ -1,4 +1,3 @@
-exp1.c
 
 //program 1
 //patel prince kumar rajeshbhai 
@@ -15,3 +14,4 @@ int main()
                   for the GNU operating system, it is now the defaues compiles on Linux, highly popular in marts and fully accessible on windows.")
       return 0;
 }
+
